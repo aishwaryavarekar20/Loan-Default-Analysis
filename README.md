@@ -31,6 +31,9 @@ The default rate by year stayed between about 11.5% and 11.7% from 2013 to 2017,
 
 # Snapshot of Dashboard (Power BI Service)
 
+Dashboard 1.png
+
+
 # Insights
 
 The loan data is presented across three dashboard pages. The following inferences can be drawn from them.
