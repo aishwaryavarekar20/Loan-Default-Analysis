@@ -36,6 +36,9 @@ Dashboard 1
 Dashboard 2 
 
 
+Dashboard 3
+
+
 # Insights
 
 The loan data is presented across three dashboard pages. The following inferences can be drawn from them.
