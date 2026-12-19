@@ -37,7 +37,7 @@ Dashboard 2
 <img width="1332" height="727" alt="Dashboard 2" src="https://github.com/user-attachments/assets/549c29a4-f35f-4168-8f22-4c27a4bac0cc" />
 
 Dashboard 3
-
+<img width="1336" height="730" alt="Dashboard 3" src="https://github.com/user-attachments/assets/3e2539bf-ec0a-4774-b0f7-9e1f0b27d93a" />
 
 # Insights
 
@@ -110,4 +110,4 @@ Year-over-year loan and default amounts swing up and down from year to year, so 
 - DAX
 - Microsoft SQL Server
 - On-premises data gateway (Standard mode)
-# Loan-Dashboard
+
