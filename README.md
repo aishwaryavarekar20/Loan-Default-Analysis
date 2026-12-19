@@ -30,8 +30,10 @@ The default rate by year stayed between about 11.5% and 11.7% from 2013 to 2017,
 - Step 8 : Published the report to Power BI Service.
 
 # Snapshot of Dashboard (Power BI Service)
+Dashboard 1
+<img width="1325" height="732" alt="Dashboard 1" src="https://github.com/user-attachments/assets/38e6c3bc-6c70-4072-90b9-d934d5d93cba" />
 
-Dashboard 1.png
+Dashboard 2 
 
 
 # Insights
