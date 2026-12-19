@@ -34,7 +34,7 @@ Dashboard 1
 <img width="1325" height="732" alt="Dashboard 1" src="https://github.com/user-attachments/assets/38e6c3bc-6c70-4072-90b9-d934d5d93cba" />
 
 Dashboard 2 
-
+<img width="1332" height="727" alt="Dashboard 2" src="https://github.com/user-attachments/assets/549c29a4-f35f-4168-8f22-4c27a4bac0cc" />
 
 Dashboard 3
 
