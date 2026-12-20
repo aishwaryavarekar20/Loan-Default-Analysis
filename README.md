@@ -1,4 +1,4 @@
-# Loan-Dashboard
+# Loan Default Analysis Dashboard
 
 ### Dashboard Link : [https://app.powerbi.com/links/Bwfzz8543F?ctid=a1b9280f-76c4-4299-8db8-c1f4804d5801&pbi_source=linkShare]
 
